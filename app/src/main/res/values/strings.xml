@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudentRank</string>
+    <string name="dashboard_title">StudentRank Dashboard</string>
+    <string name="students_title">Students</string>
+    <string name="add_student_title">Add Student</string>
+    <string name="edit_student_title">Edit Student</string>
+    <string name="subjects_title">Subjects</string>
+    <string name="marks_entry_title">Enter Marks</string>
+    <string name="rankings_title">Class Rankings</string>
+    <string name="top_performers_title">Top Performers</string>
+    <string name="subject_performance_title">Subject Performance</string>
+    <string name="student_detail_title">Student Performance</string>
+    <string name="reports_title">Reports &amp; TCP Hub</string>
+
+    <string name="no_students_message">No students found. Tap + Add Student to get started.</string>
+    <string name="no_subjects_message">No subjects found. Add a subject to start entering marks.</string>
+    <string name="no_rankings_message">No evaluated students yet. Enter marks to compute rankings.</string>
+    <string name="no_toppers_message">Enter student marks to identify the class topper and top 3 performers.</string>
+    <string name="no_marks_for_student">No marks entered for this student yet.</string>
+</resources>

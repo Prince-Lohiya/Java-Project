@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sr_primary">#1E40AF</color>
+    <color name="sr_primary_dark">#1E3A8A</color>
+    <color name="sr_primary_light">#DBEAFE</color>
+    <color name="sr_secondary">#0F766E</color>
+    <color name="sr_secondary_light">#CCFBF1</color>
+    <color name="sr_accent">#D97706</color>
+    <color name="sr_accent_light">#FEF3C7</color>
+
+    <color name="sr_bg">#F1F5F9</color>
+    <color name="sr_surface">#FFFFFF</color>
+    <color name="sr_surface_alt">#F8FAFC</color>
+    <color name="sr_border">#E2E8F0</color>
+
+    <color name="sr_text_primary">#0F172A</color>
+    <color name="sr_text_secondary">#475569</color>
+    <color name="sr_text_muted">#64748B</color>
+
+    <color name="sr_pass">#15803D</color>
+    <color name="sr_pass_bg">#DCFCE7</color>
+    <color name="sr_fail">#B91C1C</color>
+    <color name="sr_fail_bg">#FEE2E2</color>
+    <color name="sr_gold">#B45309</color>
+    <color name="sr_gold_bg">#FEF3C7</color>
+    <color name="sr_silver">#475569</color>
+    <color name="sr_silver_bg">#E2E8F0</color>
+    <color name="sr_bronze">#9A3412</color>
+    <color name="sr_bronze_bg">#FFEDD5</color>
+    <color name="white">#FFFFFF</color>
+</resources>
